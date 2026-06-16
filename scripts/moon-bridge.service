@@ -1,0 +1,13 @@
+[Unit]
+Description=Moon Bridge - Codex API Transform Proxy
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/moon-bridge -config /home/agentuser/.moon-bridge/config.yml
+Restart=on-failure
+RestartSec=5
+EnvironmentFile=/home/agentuser/.hermes/.env
+
+[Install]
+WantedBy=default.target

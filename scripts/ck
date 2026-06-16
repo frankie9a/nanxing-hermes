@@ -1,0 +1,6 @@
+#!/bin/bash
+# ck - Codex CLI with Kimi K2.7 Code model
+# 用法: ck <自然语言任务>
+# 硬超时 600s，防止 API 挂起导致僵死
+exec timeout 600 codex exec --sandbox danger-full-access --skip-git-repo-check \
+  -m kimi-for-coding -c 'model_provider="kimi"' "$@"

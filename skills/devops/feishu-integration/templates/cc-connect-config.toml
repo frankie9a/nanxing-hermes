@@ -1,0 +1,27 @@
+# cc-connect 飞书 + Codex 配置模板
+# 路径: ~/.cc-connect/config.toml
+
+[[projects]]
+name = "codex-feishu"
+admin_from = "ou_db262400963e36507bf86e4ce7d58eb0"  # 老唐的 open_id
+
+[projects.agent]
+type = "codex"
+
+[projects.agent.options]
+work_dir = "/home/agentuser/projects"
+mode = "default"
+
+[[projects.platforms]]
+type = "feishu"
+
+[projects.platforms.options]
+app_id = "cli_aa8fe0ab9a399cc3"
+app_secret = "<from config.env>"
+domain = "https://open.feishu.cn"
+enable_feishu_card = false
+
+# 注意：
+# - 不要设置 progress_style = "compact"，飞书不支持
+# - done_emoji = "Done" 可选，完成后在用户消息上加 ✅ 反应
+# - 文件附件需要飞书应用有 im:resource 权限

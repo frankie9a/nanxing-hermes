@@ -1,0 +1,4 @@
+#!/bin/bash
+# 老唐 Codex CLI 快捷命令（氛围式编程，零参数）
+# 硬超时 600s，防止 API 挂起导致僵死
+exec timeout 600 codex exec --sandbox danger-full-access --skip-git-repo-check "$@"

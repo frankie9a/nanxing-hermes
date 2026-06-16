@@ -1,0 +1,17 @@
+model_provider = "openai"
+model = "gpt-5.4"
+model_reasoning_effort = "medium"
+network_access = "enabled"
+disable_response_storage = true
+
+[model_providers.openai]
+name = "OpenAI"
+base_url = "https://api.openai.com/v1"
+env_key = "OPENAI_API_KEY"
+wire_api = "responses"
+requires_openai_auth = true
+
+[models_metadata]
+"gpt-5.4" = { context_window = 200000, max_output_tokens = 32768 }
+"gpt-5.4-mini" = { context_window = 200000, max_output_tokens = 32768 }
+"o4-mini" = { context_window = 200000, max_output_tokens = 100000 }

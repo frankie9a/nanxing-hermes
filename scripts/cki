@@ -1,0 +1,10 @@
+#!/bin/bash
+# cki - Codex CLI Kimi 交互式会话
+# 用法: cki
+# 进入持续交互式会话，默认模型 kimi-for-coding (256K上下文)
+
+exec codex \
+  -m kimi-for-coding \
+  -c 'model_provider="kimi"' \
+  --sandbox danger-full-access \
+  "$@"
