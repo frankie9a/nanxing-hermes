@@ -2,3 +2,6 @@
 !config.yaml
 !CONFIG_CHANGELOG.md
 !.gitignore
+!skills/
+!scripts/
+!README.md
